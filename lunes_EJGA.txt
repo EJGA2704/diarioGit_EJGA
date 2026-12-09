@@ -1,1 +1,7 @@
-"Aprendi a crear repositorios en github ademas de aprender a crear y cargar mi repositorio" 
+1. Aprendi a crear repositorios en github ademas de aprender a crear y cargar mi repositorio.
+2. Aprendi a crear archivos
+3. Aprendi a ver el estado con git status
+4. Aprendi a preparar el archivo con git add
+5. Aprendi a guardar una versión con git commit
+6. Aprendi a subir mi repositorio con git push
+7. Incorpore mi token con git push 
